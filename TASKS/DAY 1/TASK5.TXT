@@ -1,0 +1,14 @@
+PYTHON INTERNSHIP – DAY 1
+
+TASK 5: RESEARCH QUESTION
+
+Question: Name one company that uses Python in production. What do they use it for specifically?
+
+Answer:
+
+Instagram, which is owned by Meta, uses Python in its production environment. Instagram uses Python and the Django web framework to power its backend application. Python helps Instagram manage its web application and backend operations.
+
+Source:
+Meta Engineering Blog
+
+https://engineering.fb.com/2023/11/21/production-engineering/writing-linting-python-at-scale-meta/

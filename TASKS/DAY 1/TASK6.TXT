@@ -1,0 +1,24 @@
+PYTHON INTERNSHIP – DAY 1
+
+TASK 6: PUSH TO GITHUB
+
+Repository Name:
+python-internship
+
+Folder Name:
+day-01
+
+Files Uploaded:
+
+1. TASK1.txt
+2. TASK2.png
+3. TASK3.py
+4. TASK4.py
+5. TASK5.txt
+6. TASK6.txt
+
+GitHub Repository:
+https://github.com/arshvh/PYTHON-INTERNSHIP
+
+Submission Status:
+Pending GitHub Upload.
