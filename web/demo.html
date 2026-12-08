@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Excel Automation Demo Form</title>
+<style>
+body{font:16px Arial,sans-serif;max-width:650px;margin:40px auto;padding:20px;background:#f3f5f9;color:#202938}
+main{background:#fff;padding:28px;border-radius:12px;box-shadow:0 4px 20px #0001}
+label{display:block;margin:15px 0 6px;font-weight:600}
+input,textarea{width:100%;box-sizing:border-box;padding:11px;border:1px solid #cbd2df;border-radius:6px;font:inherit}
+button{margin-top:20px;padding:12px 20px;background:#175cd3;color:white;border:0;border-radius:6px;cursor:pointer}
+#success{color:#087443;font-weight:bold;margin-top:16px}
+</style></head>
+<body><main>
+<h2>Local Demo Web Form</h2>
+<p>This local page is included to test the automation safely.</p>
+<form id="demo">
+<label>Name</label><input name="name" required>
+<label>Email</label><input name="email" type="email" required>
+<label>Phone</label><input name="phone" required>
+<label>Message</label><textarea name="message" required></textarea>
+<button type="submit">Submit demo record</button>
+</form><div id="success" role="status"></div>
+<script>
+document.querySelector('#demo').addEventListener('submit',e=>{
+ e.preventDefault();
+ document.querySelector('#success').textContent='Demo record received successfully.';
+});
+</script></main></body></html>

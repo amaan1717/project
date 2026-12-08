@@ -1,0 +1,20 @@
+{
+  "site_mode": "demo",
+  "target_url": "",
+  "test_mode": true,
+  "required_columns": [
+    "Name",
+    "Email",
+    "Phone",
+    "Message"
+  ],
+  "field_selectors": {
+    "Name": "input[name='name']",
+    "Email": "input[name='email']",
+    "Phone": "input[name='phone']",
+    "Message": "textarea[name='message']"
+  },
+  "submit_selector": "button[type='submit']",
+  "success_selector": "#success",
+  "wait_after_submit_ms": 800
+}
